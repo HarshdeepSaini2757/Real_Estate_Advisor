@@ -1,0 +1,51 @@
+artifact_path: file:C:/Users/VICTUS/Desktop/real_estate_advisor/mlruns/1/models/m-db90104ef74e4c24b2e291acf8882fb8/artifacts
+flavors:
+  python_function:
+    data: model.ubj
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.xgboost
+    python_version: 3.13.5
+  xgboost:
+    code: null
+    data: model.ubj
+    model_class: xgboost.sklearn.XGBClassifier
+    model_format: ubj
+    xgb_version: 3.2.0
+is_signature_from_type_hint: false
+mlflow_version: 3.12.0
+model_id: m-db90104ef74e4c24b2e291acf8882fb8
+model_size_bytes: 308399
+model_uuid: m-db90104ef74e4c24b2e291acf8882fb8
+prompts: null
+run_id: f38a6ba1180144668bbb277cf26ac573
+saved_input_example_info:
+  artifact_path: input_example.json
+  pandas_orient: split
+  serving_input_path: serving_input_example.json
+  type: dataframe
+signature:
+  inputs: '[{"type": "long", "name": "BHK", "required": true}, {"type": "long", "name":
+    "Size_in_SqFt", "required": true}, {"type": "long", "name": "Floor_No", "required":
+    true}, {"type": "long", "name": "Total_Floors", "required": true}, {"type": "long",
+    "name": "Nearby_Schools", "required": true}, {"type": "long", "name": "Nearby_Hospitals",
+    "required": true}, {"type": "long", "name": "Property_Type", "required": true},
+    {"type": "long", "name": "Furnished_Status", "required": true}, {"type": "long",
+    "name": "Public_Transport_Accessibility", "required": true}, {"type": "long",
+    "name": "Parking_Space", "required": true}, {"type": "long", "name": "Security",
+    "required": true}, {"type": "long", "name": "Facing", "required": true}, {"type":
+    "long", "name": "Owner_Type", "required": true}, {"type": "long", "name": "Availability_Status",
+    "required": true}, {"type": "long", "name": "City", "required": true}, {"type":
+    "long", "name": "State", "required": true}, {"type": "double", "name": "Price_per_SqFt",
+    "required": true}, {"type": "long", "name": "Age_of_Property", "required": true},
+    {"type": "double", "name": "Floor_Ratio", "required": true}, {"type": "long",
+    "name": "Amenities_Count", "required": true}, {"type": "double", "name": "School_Density_Score",
+    "required": true}, {"type": "double", "name": "Hospital_Score", "required": true},
+    {"type": "double", "name": "Infrastructure_Score", "required": true}, {"type":
+    "double", "name": "Size_per_BHK", "required": true}]'
+  outputs: '[{"type": "tensor", "tensor-spec": {"dtype": "float32", "shape": [-1,
+    2]}}]'
+  params: null
+type_hint_from_example: false
+utc_time_created: '2026-05-14 08:19:41.659071'
